@@ -14,7 +14,7 @@ public class BankAccount {
     private String email;
     private String phone;
 
-    private static final double BALANCE_LIMIT = 1000.00;
+    private static final double BALANCE_LIMIT = 1500.00;
     private static int generateAcntNumber = 101;
 
     public BankAccount(String holderName, double balance, String email, String phone) {
